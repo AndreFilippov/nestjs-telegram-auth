@@ -1,0 +1,50 @@
+{
+  "name": "@andrei_filippov/nestjs-telegram-auth",
+  "version": "3.0.0",
+  "description": "NestJS module for Telegram WebApp authentication",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist/**/*"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "nestjs",
+    "telegram",
+    "auth",
+    "webapp",
+    "guard",
+    "decorator"
+  ],
+  "author": "Andrei Filippov",
+  "license": "MIT",
+  "peerDependencies": {
+    "@nestjs/common": ">=9.0.0",
+    "@nestjs/core": ">=9.0.0",
+    "reflect-metadata": "^0.2.0",
+    "rxjs": "^7.8.0"
+  },
+  "devDependencies": {
+    "@nestjs/common": ">=9.0.0",
+    "@nestjs/core": ">=9.0.0",
+    "@nestjs/platform-express": ">=9.0.0",
+    "@types/node": "^20.0.0",
+    "reflect-metadata": "^0.2.0",
+    "rxjs": "^7.8.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AndreFilippov/nestjs-telegram-auth.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AndreFilippov/nestjs-telegram-auth/issues"
+  },
+  "homepage": "https://github.com/AndreFilippov/nestjs-telegram-auth#readme"
+}
